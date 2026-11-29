@@ -148,4 +148,4 @@ SHOT_077: A quiet place to be honest · SHOT_078: Both parts of the team · SHOT
 
 ## Original six family identities
 
-[14 unchanged cast previews](../ref/characters/)
+[Family lineup](../ref/characters/FAMILY_lineup.jpg) · [Four character sheets](../ref/characters/)

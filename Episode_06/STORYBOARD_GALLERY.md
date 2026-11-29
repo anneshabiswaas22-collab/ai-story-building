@@ -148,4 +148,4 @@ SHOT_077: The whole family leaves together · SHOT_078: The budget has an honest
 
 ## Original six family identities
 
-[14 unchanged cast previews](../ref/characters/)
+[Family lineup](../ref/characters/FAMILY_lineup.jpg) · [Four character sheets](../ref/characters/)

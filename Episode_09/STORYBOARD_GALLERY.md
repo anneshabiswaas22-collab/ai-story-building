@@ -148,4 +148,4 @@ SHOT_077: A very small ambition · SHOT_078: One last honest entry · SHOT_079: 
 
 ## Original six family identities
 
-[14 unchanged cast previews](../ref/characters/)
+[Family lineup](../ref/characters/FAMILY_lineup.jpg) · [Four character sheets](../ref/characters/)

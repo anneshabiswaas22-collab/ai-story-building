@@ -148,4 +148,4 @@ SHOT_077: A different kind of perfect · SHOT_078: The little assistant retires 
 
 ## Original six family identities
 
-[14 unchanged cast previews](../ref/characters/)
+[Family lineup](../ref/characters/FAMILY_lineup.jpg) · [Four character sheets](../ref/characters/)

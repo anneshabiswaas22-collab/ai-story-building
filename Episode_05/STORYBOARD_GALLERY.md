@@ -148,4 +148,4 @@ SHOT_077: The second useful job · SHOT_078: One map, the right way up · SHOT_0
 
 ## Original six family identities
 
-[14 unchanged cast previews](../ref/characters/)
+[Family lineup](../ref/characters/FAMILY_lineup.jpg) · [Four character sheets](../ref/characters/)
