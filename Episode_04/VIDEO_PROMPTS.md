@@ -19,7 +19,6 @@ Use the unchanged [cast previews](../ref/characters/), [continuity ledger (histo
 
 Legacy sync scripts and subtitle files are not included in this production layout. Retiming must be checked against recorded dialogue before assembly.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_001 | 00:00:00–00:00:10 | A pair for school
 
 **Characters:** MAYA, DAN, MAX. **Location:** HOME_KITCHEN. **Wardrobe:** W01 only.
@@ -196,7 +195,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **LEO:** Lucky for us. They know how to get to the door.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_009 | 00:01:20–00:01:30 | Doors and directions
 
 **Characters:** DAN, MAYA, NINA, LEO, ELLA, MAX. **Location:** MALL_ENTRANCE. **Wardrobe:** W01 only.
@@ -373,7 +371,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **DAN:** Max is. My feet can stay in my shoes.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_017 | 00:02:40–00:02:50 | An overconfident comparison
 
 **Characters:** DAN, MAX, ELLA. **Location:** SHOE_FITTING. **Wardrobe:** W01 only.
@@ -550,7 +547,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **NINA:** Where they measure feet and let us try shoes.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_025 | 00:04:00–00:04:10 | A familiar hello
 
 **Characters:** ROSE, MAYA, DAN. **Location:** MALL_CORRIDOR. **Wardrobe:** W01 only.
@@ -727,7 +723,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAX:** Yes. My feet have been looking forward to that bench.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_033 | 00:05:20–00:05:30 | Ask before using
 
 **Characters:** NINA, MAX, DAN. **Location:** SHOE_FITTING. **Wardrobe:** W01 only.
@@ -906,7 +901,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **LEO:** Let's hear from Max's heel first.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_041 | 00:06:40–00:06:50 | Loose is information
 
 **Characters:** NINA, MAX, ELLA. **Location:** SHOE_FITTING. **Wardrobe:** W01 only.
@@ -1084,7 +1078,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAX:** Steady. I can feel the floor without a hard edge.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_049 | 00:08:00–00:08:10 | The mirror is not the judge
 
 **Characters:** MAX, MAYA, DAN. **Location:** SHOE_FITTING. **Wardrobe:** W01 only.
@@ -1262,7 +1255,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **LEO:** And our one good pair stays together in its box.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_057 | 00:09:20–00:09:30 | The pair on the counter
 
 **Characters:** DAN, LEO, MAX. **Location:** SHOE_CHECKOUT. **Wardrobe:** W01 only.
@@ -1446,7 +1438,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAX:** Good. We know exactly which box goes with them.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_065 | 00:10:40–00:10:50 | A policy is not a refund
 
 **Characters:** MAX, MAYA, DAN. **Location:** SHOE_CHECKOUT. **Wardrobe:** W01 only.
@@ -1624,7 +1615,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAX:** Yes, and the boxed pair comes too.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_073 | 00:12:00–00:12:10 | Home, same kitchen
 
 **Characters:** DAN, NINA, MAX. **Location:** HOME_KITCHEN. **Wardrobe:** W01 only.

@@ -16,7 +16,6 @@ Use the unchanged [cast previews](../ref/characters/), [continuity ledger (histo
 
 Legacy sync scripts and subtitle files are not included in this production layout. Retiming must be checked against recorded dialogue before assembly.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_001 | 00:00:00–00:00:10 | A grandmother at the door
 
 **Characters:** MAYA, NINA, RUTH. **Location:** HOME_ENTRY. **Wardrobe:** W01 only.
@@ -193,7 +192,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **ELLA:** I already have a pair of tenants in mind, Grandma.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_009 | 00:01:20–00:01:30 | A clean place to sort
 
 **Characters:** NINA, LEO, ELLA. **Location:** LAUNDRY_NOOK. **Wardrobe:** W01 only.
@@ -372,7 +370,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAYA:** Dan, whose suitcase did you use?
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_017 | 00:02:40–00:02:50 | A drawer cannot answer
 
 **Characters:** MAX, LEO, DAN. **Location:** LAUNDRY_NOOK. **Wardrobe:** W01 only.
@@ -549,7 +546,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **DAN:** Okay, Max. What gives this particular pair away?
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_025 | 00:04:00–00:04:10 | A description worth hearing
 
 **Characters:** MAX, DAN, MAYA. **Location:** GUEST_ROOM. **Wardrobe:** W01 only.
@@ -726,7 +722,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAX:** Look, both heels are green. I checked the other one.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_033 | 00:05:20–00:05:30 | Two socks make this pair
 
 **Characters:** MAX, ELLA, NINA. **Location:** LAUNDRY_NOOK. **Wardrobe:** W01 only.
@@ -909,7 +904,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **LEO:** Good. Now I can find them without opening Max's.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_041 | 00:06:40–00:06:50 | Leo joins the checked row
 
 **Characters:** DAN, LEO, NINA. **Location:** LAUNDRY_NOOK. **Wardrobe:** W01 only.
@@ -1094,7 +1088,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAX:** That would've been quite a squeeze, Dad.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_049 | 00:08:00–00:08:10 | A joke that stays a joke
 
 **Characters:** DAN, MAX, ELLA. **Location:** LAUNDRY_NOOK. **Wardrobe:** W01 only.
@@ -1271,7 +1264,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **DAN:** Good. It matters which way you're standing when you say left.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_057 | 00:09:20–00:09:30 | The three adult cubes
 
 **Characters:** DAN, MAYA, NINA. **Location:** LAUNDRY_NOOK. **Wardrobe:** W01 only.
@@ -1450,7 +1442,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **DAN:** I like asking before I have to carry it back.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_065 | 00:10:40–00:10:50 | The towel finds its drawer
 
 **Characters:** NINA, MAYA, DAN. **Location:** GUEST_ROOM. **Wardrobe:** W01 only.
@@ -1629,7 +1620,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAX:** Next time they're staying here without buying a ticket.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_073 | 00:12:00–00:12:10 | Six people, familiar seats
 
 **Characters:** DAN, MAYA, NINA, LEO, ELLA, MAX. **Location:** HOME_TABLE. **Wardrobe:** W01 only.

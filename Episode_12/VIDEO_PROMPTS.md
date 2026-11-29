@@ -14,7 +14,6 @@ Timing plan: 10 seconds per clip, 80 clips, 13:20 planned episode runtime. Start
 
 <a name="shot-001"></a>
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_001 | 00:00:00–00:00:10 | Somebody framed a shoe
 
 **Clip:** 10 seconds, 16:9. Frame only the named panel in the series’ warm, stylized 3D. Let the action continue through natural General American dialogue.
@@ -215,7 +214,6 @@ Timing plan: 10 seconds per clip, 80 clips, 13:20 planned episode runtime. Start
 
 <a name="shot-009"></a>
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_009 | 00:01:20–00:01:30 | Both jobs
 
 **Clip:** 10 seconds, 16:9. Frame only the named panel in the series’ warm, stylized 3D. Let the action continue through natural General American dialogue.
@@ -416,7 +414,6 @@ Timing plan: 10 seconds per clip, 80 clips, 13:20 planned episode runtime. Start
 
 <a name="shot-017"></a>
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_017 | 00:02:40–00:02:50 | A gap with a name
 
 **Clip:** 10 seconds, 16:9. Frame only the named panel in the series’ warm, stylized 3D. Let the action continue through natural General American dialogue.
@@ -619,7 +616,6 @@ Timing plan: 10 seconds per clip, 80 clips, 13:20 planned episode runtime. Start
 
 <a name="shot-025"></a>
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_025 | 00:04:00–00:04:10 | A clock the size of a pea
 
 **Clip:** 10 seconds, 16:9. Frame only the named panel in the series’ warm, stylized 3D. Let the action continue through natural General American dialogue.
@@ -820,7 +816,6 @@ Timing plan: 10 seconds per clip, 80 clips, 13:20 planned episode runtime. Start
 
 <a name="shot-033"></a>
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_033 | 00:05:20–00:05:30 | A different kind of help
 
 **Clip:** 10 seconds, 16:9. Frame only the named panel in the series’ warm, stylized 3D. Let the action continue through natural General American dialogue.
@@ -1021,7 +1016,6 @@ Timing plan: 10 seconds per clip, 80 clips, 13:20 planned episode runtime. Start
 
 <a name="shot-041"></a>
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_041 | 00:06:40–00:06:50 | The space stays open
 
 **Clip:** 10 seconds, 16:9. Frame only the named panel in the series’ warm, stylized 3D. Let the action continue through natural General American dialogue.
@@ -1222,7 +1216,6 @@ Timing plan: 10 seconds per clip, 80 clips, 13:20 planned episode runtime. Start
 
 <a name="shot-049"></a>
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_049 | 00:08:00–00:08:10 | The part under the bow
 
 **Clip:** 10 seconds, 16:9. Frame only the named panel in the series’ warm, stylized 3D. Let the action continue through natural General American dialogue.
@@ -1425,7 +1418,6 @@ Timing plan: 10 seconds per clip, 80 clips, 13:20 planned episode runtime. Start
 
 <a name="shot-057"></a>
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_057 | 00:09:20–00:09:30 | One more, by myself
 
 **Clip:** 10 seconds, 16:9. Frame only the named panel in the series’ warm, stylized 3D. Let the action continue through natural General American dialogue.
@@ -1626,7 +1618,6 @@ Timing plan: 10 seconds per clip, 80 clips, 13:20 planned episode runtime. Start
 
 <a name="shot-065"></a>
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_065 | 00:10:40–00:10:50 | After the click
 
 **Clip:** 10 seconds, 16:9. Frame only the named panel in the series’ warm, stylized 3D. Let the action continue through natural General American dialogue.
@@ -1829,7 +1820,6 @@ Timing plan: 10 seconds per clip, 80 clips, 13:20 planned episode runtime. Start
 
 <a name="shot-073"></a>
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_073 | 00:12:00–00:12:10 | Toe first
 
 **Clip:** 10 seconds, 16:9. Frame only the named panel in the series’ warm, stylized 3D. Let the action continue through natural General American dialogue.

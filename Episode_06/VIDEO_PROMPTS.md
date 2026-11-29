@@ -18,7 +18,6 @@ Use the unchanged [cast previews](../ref/characters/), [continuity ledger (histo
 
 Legacy sync scripts and subtitle files are not included in this production layout. Retiming must be checked against recorded dialogue before assembly.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_001 | 00:00:00–00:00:10 | A dinner invitation
 
 **Characters:** DAN, MAYA, NINA. **Location:** HOME_KITCHEN. **Wardrobe:** W01 only.
@@ -195,7 +194,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **NINA:** Let's see if dinner fits through with you.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_009 | 00:01:20–00:01:30 | A welcoming doorway
 
 **Characters:** DAN, MAYA, NINA, LEO, ELLA, MAX. **Location:** RESTAURANT_ENTRANCE. **Wardrobe:** W01 only.
@@ -376,7 +374,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **NINA:** Leave it there, Max. There's room beside your menu.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_017 | 00:02:40–00:02:50 | A menu has neighborhoods
 
 **Characters:** LEO, ELLA, DAN. **Location:** RESTAURANT_TABLE. **Wardrobe:** W01 only.
@@ -555,7 +552,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **NINA:** Listen to the question, Dan. Which did you mean?
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_025 | 00:04:00–00:04:10 | The little pepper picture
 
 **Characters:** DAN, LEO, MAYA. **Location:** RESTAURANT_TABLE. **Wardrobe:** W01 only.
@@ -734,7 +730,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAYA:** Good. We can enjoy dinner without guessing at the end.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_033 | 00:05:20–00:05:30 | Everyone says their own order
 
 **Characters:** LEO, ELLA, MAX. **Location:** RESTAURANT_TABLE. **Wardrobe:** W01 only.
@@ -913,7 +908,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **DAN:** One little question is cheaper than another whole dinner.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_041 | 00:06:40–00:06:50 | An appetizer stays on the menu
 
 **Characters:** LEO, MAX, NINA. **Location:** RESTAURANT_TABLE. **Wardrobe:** W01 only.
@@ -1092,7 +1086,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **DAN:** Good point. Those are two different checks for my soup.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_049 | 00:08:00–00:08:10 | The soup gets its sentence
 
 **Characters:** DAN, MAYA, LEO. **Location:** RESTAURANT_TABLE. **Wardrobe:** W01 only.
@@ -1269,7 +1262,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAX:** Right beside my plate, where my elbow can miss it.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_057 | 00:09:20–00:09:30 | A pause in the middle
 
 **Characters:** DAN, MAYA, NINA, LEO, ELLA, MAX. **Location:** RESTAURANT_WIDE. **Wardrobe:** W01 only.
@@ -1449,7 +1441,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **NINA:** Let's look it over together when it gets here.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_065 | 00:10:40–00:10:50 | A clear table keeps one box
 
 **Characters:** MAYA, NINA, DAN. **Location:** RESTAURANT_TABLE. **Wardrobe:** W01 only.
@@ -1631,7 +1622,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAYA:** Good. We'll have everything together when you come back.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_073 | 00:12:00–00:12:10 | Eighty to settle the meal
 
 **Characters:** DAN. **Location:** SERVICE_COUNTER. **Wardrobe:** W01 only.

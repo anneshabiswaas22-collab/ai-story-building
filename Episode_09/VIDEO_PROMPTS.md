@@ -21,7 +21,6 @@ Use the unchanged [cast previews](../ref/characters/), [continuity ledger (histo
 
 Legacy sync scripts and subtitle files are not included in this production layout. Retiming must be checked against recorded dialogue before assembly.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_001 | 00:00:00–00:00:10 | A small garden plan
 
 **Characters:** DAN, MAYA, NINA. **Location:** HOME_KITCHEN. **Wardrobe:** W01 only.
@@ -198,7 +197,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAYA:** Look ahead. There's our bench.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_009 | 00:01:20–00:01:30 | Uncle Ben brings empty homes
 
 **Characters:** BEN, DAN, MAYA. **Location:** GARDEN_PATH. **Wardrobe:** W01 only.
@@ -375,7 +373,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **DAN:** Understood. Even ambitious gardeners carry their tools down low.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_017 | 00:02:40–00:02:50 | Saucers under empty pots
 
 **Characters:** MAYA, NINA, ELLA. **Location:** POTTING_BENCH. **Wardrobe:** W01 only.
@@ -552,7 +549,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **DAN:** And a better start than planting a coin in that pot.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_025 | 00:04:00–00:04:10 | A small root ball
 
 **Characters:** MAYA, ELLA, DAN. **Location:** POTTING_BENCH. **Wardrobe:** W01 only.
@@ -729,7 +725,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **LEO:** I think that stem would vote for a little elbow room.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_033 | 00:05:20–00:05:30 | Two plants, two names
 
 **Characters:** MAYA, MAX, ELLA. **Location:** POTTING_BENCH. **Wardrobe:** W01 only.
@@ -908,7 +903,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **NINA:** Save room for that first shoot.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_041 | 00:06:40–00:06:50 | Write before you stick
 
 **Characters:** LEO, ELLA, DAN. **Location:** POTTING_BENCH. **Wardrobe:** W01 only.
@@ -1085,7 +1079,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAX:** I can wait. The water doesn't need my help to sink in.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_049 | 00:08:00–00:08:10 | Wait for the water
 
 **Characters:** MAYA, ELLA, DAN. **Location:** POTTING_BENCH. **Wardrobe:** W01 only.
@@ -1262,7 +1255,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **ELLA:** I'll write the amount we used, so we remember today.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_057 | 00:09:20–00:09:30 | Drainage is not a bath
 
 **Characters:** MAYA, DAN, MAX. **Location:** POTTING_BENCH. **Wardrobe:** W01 only.
@@ -1439,7 +1431,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **DAN:** Good. Tomorrow the soil can tell us what to do next.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_065 | 00:10:40–00:10:50 | Gloves off the right way
 
 **Characters:** MAYA, NINA, ELLA. **Location:** GARDEN_PATH. **Wardrobe:** W01 only.
@@ -1616,7 +1607,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **DAN:** And I already know all three of these neighbors by name.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_073 | 00:12:00–00:12:10 | The quiet pot has company
 
 **Characters:** MAX, ELLA, LEO. **Location:** GARDEN_POTS. **Wardrobe:** W01 only.

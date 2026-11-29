@@ -23,7 +23,6 @@ Use the unchanged [cast previews](../ref/characters/), [continuity ledger (histo
 
 Legacy sync scripts and subtitle files are not included in this production layout. Retiming must be checked against recorded dialogue before assembly.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_001 | 00:00:00–00:00:10 | A library morning
 
 **Characters:** DAN, MAYA, NINA. **Location:** HOME_KITCHEN. **Wardrobe:** W01 only.
@@ -200,7 +199,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **ELLA:** I don't think any of my seeds will run away either.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_009 | 00:01:20–00:01:30 | A stop that looks familiar
 
 **Characters:** DAN, MAYA, NINA, LEO, ELLA, MAX. **Location:** WRONG_STOP. **Wardrobe:** W01 only.
@@ -377,7 +375,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAYA:** The bakery's a better clue than your watch this time.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_017 | 00:02:40–00:02:50 | A stop with no legs
 
 **Characters:** MAX, DAN, NINA. **Location:** WRONG_STOP. **Wardrobe:** W01 only.
@@ -556,7 +553,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **LEO:** Library, Dad. That's our destination.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_025 | 00:04:00–00:04:10 | A map is not the whole street
 
 **Characters:** MAYA, LEO, DAN. **Location:** WRONG_STOP. **Wardrobe:** W01 only.
@@ -737,7 +733,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **NINA:** Bye, Dad. We'll save you the story of both stops.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_033 | 00:05:20–00:05:30 | The better question
 
 **Characters:** DAN, ELLA, LEO. **Location:** WRONG_STOP. **Wardrobe:** W01 only.
@@ -914,7 +909,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAX:** It'd be nice if this bench came with directions too.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_041 | 00:06:40–00:06:50 | Northbound at last
 
 **Characters:** DAN, MAYA, NINA, LEO, ELLA, MAX. **Location:** CORRECT_STOP. **Wardrobe:** W01 only.
@@ -1091,7 +1085,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **ELLA:** I'll wait right here with you until it's clear.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_049 | 00:08:00–00:08:10 | A quiet hello to the driver
 
 **Characters:** DAN, MAYA. **Location:** CORRECT_STOP. **Wardrobe:** W01 only.
@@ -1268,7 +1261,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **DAN:** For once, your feet don't have to lead the way.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_057 | 00:09:20–00:09:30 | The route on the leaflet
 
 **Characters:** LEO, NINA, MAYA. **Location:** BUS_INTERIOR. **Wardrobe:** W01 only.
@@ -1445,7 +1437,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **DAN:** That was the part I needed help with.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_065 | 00:10:40–00:10:50 | Through the right door
 
 **Characters:** DAN, MAYA, NINA, LEO, ELLA, MAX. **Location:** LIBRARY_FOYER. **Wardrobe:** W01 only.
@@ -1622,7 +1613,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAX:** Yes, please. I think my backpack can handle that dinosaur.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_073 | 00:12:00–00:12:10 | Borrowing has a record
 
 **Characters:** NINA, LEO, ELLA. **Location:** LIBRARY_FOYER. **Wardrobe:** W01 only.
