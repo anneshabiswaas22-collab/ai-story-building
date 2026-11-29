@@ -148,4 +148,4 @@ SHOT_077: The joke finds its limit · SHOT_078: A different picnic plan · SHOT_
 
 ## Original six family identities
 
-[14 unchanged cast previews](../ref/characters/)
+[Family lineup](../ref/characters/FAMILY_lineup.jpg) · [Four character sheets](../ref/characters/)

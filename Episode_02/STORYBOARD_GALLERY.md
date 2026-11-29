@@ -150,4 +150,4 @@ The kitchen preview is shared unchanged with Episode 01; the four new location i
 
 ## Permanent cast gallery
 
-[All 14 unchanged character previews](../ref/characters/) · [Adult lineup](../ref/characters/ADULTS_lineup.jpg) · [Children’s lineup](../ref/characters/CHILDREN_lineup.jpg)
+[Family lineup](../ref/characters/FAMILY_lineup.jpg) · [Four character sheets](../ref/characters/)
