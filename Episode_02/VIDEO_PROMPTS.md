@@ -10,7 +10,6 @@ Global negatives: no replacement faces, extra family members, wardrobe changes, 
 
 Legacy sync scripts and subtitle files are not included in this production layout. Retiming must be checked against recorded dialogue before assembly.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_001 | 00:00:00–00:00:10 | One card, two colors
 
 **Characters:** DAN, MAYA, NINA. **Location:** HOME_KITCHEN. **Wardrobe:** W01 only.
@@ -189,7 +188,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **LEO:** It's a trial position. Let's see what you choose.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_009 | 00:01:20–00:01:30 | The fruit shop
 
 **Characters:** DAN, MAYA, NINA, LEO, ELLA, MAX. **Location:** FRUIT_SHOP_WIDE. **Wardrobe:** W01 only.
@@ -366,7 +364,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **ELLA:** Let's find out before you guess again.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_017 | 00:02:40–00:02:50 | A proper washing pause
 
 **Characters:** NINA, MAX, MAYA, ELLA, DAN, LEO. **Location:** FRUIT_COUNTER. **Wardrobe:** W01 only.
@@ -543,7 +540,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **ELLA:** I'll help you find a pair that looks good.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_025 | 00:04:00–00:04:10 | An apple is not a trophy
 
 **Characters:** MAYA, ELLA, DAN. **Location:** FRUIT_COUNTER. **Wardrobe:** W01 only.
@@ -720,7 +716,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **DAN:** I'm glad you said weight. I'd be here counting all day.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_033 | 00:05:20–00:05:30 | Weight, then price
 
 **Characters:** MAYA, LEO, DAN. **Location:** FRUIT_COUNTER. **Wardrobe:** W01 only.
@@ -897,7 +892,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **LEO:** The melon can stay on its very own shelf.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_041 | 00:06:40–00:06:50 | Reading the total
 
 **Characters:** LEO, DAN, ELLA. **Location:** FRUIT_COUNTER. **Wardrobe:** W01 only.
@@ -1074,7 +1068,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **ELLA:** Easier to share, too. Everybody helped pick something.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_049 | 00:08:00–00:08:10 | The real checkout
 
 **Characters:** DAN, LEO, MAYA. **Location:** FRUIT_CHECKOUT. **Wardrobe:** W01 only.
@@ -1251,7 +1244,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **NINA:** Wait until it's mixed in. Then tell me what you taste.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_057 | 00:09:20–00:09:30 | Clean hands again
 
 **Characters:** MAYA, NINA, DAN, LEO, ELLA, MAX. **Location:** HOME_KITCHEN. **Wardrobe:** W01 only.
@@ -1428,7 +1420,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAX:** Good. My tongue would like a little warning today.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_065 | 00:10:40–00:10:50 | Saving the other halves
 
 **Characters:** MAYA, ELLA, NINA. **Location:** HOME_KITCHEN. **Wardrobe:** W01 only.
@@ -1605,7 +1596,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **DAN:** Oh. I could've asked what felt special to you.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_073 | 00:12:00–00:12:10 | Already special
 
 **Characters:** MAX, DAN, NINA. **Location:** HOME_GARDEN. **Wardrobe:** W01 only.

@@ -17,7 +17,6 @@ Use the unchanged [cast previews](../ref/characters/), [continuity ledger (histo
 
 Legacy sync scripts and subtitle files are not included in this production layout. Retiming must be checked against recorded dialogue before assembly.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_001 | 00:00:00–00:00:10 | A party for our team
 
 **Characters:** DAN, MAYA, NINA. **Location:** HOME_KITCHEN. **Wardrobe:** W01 only.
@@ -194,7 +193,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **ELLA:** Good. We want to hear it when the cake comes.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_009 | 00:01:20–00:01:30 | One banner, a clear doorway
 
 **Characters:** MAYA, LEO, MAX. **Location:** HOME_PORCH. **Wardrobe:** W01 only.
@@ -371,7 +369,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **DAN:** A message before a doorbell? That's worth a look.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_017 | 00:02:40–00:02:50 | Delivered, but not here
 
 **Characters:** NINA, DAN, LEO. **Location:** HOME_KITCHEN. **Wardrobe:** W01 only.
@@ -548,7 +545,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **LEO:** Good. We can describe what's actually in the picture.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_025 | 00:04:00–00:04:10 | Read the message completely
 
 **Characters:** DAN, NINA, LEO. **Location:** HOME_KITCHEN. **Wardrobe:** W01 only.
@@ -725,7 +721,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAX:** And it sounds friendlier if you're on the other side.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_033 | 00:05:20–00:05:30 | Who goes and who stays?
 
 **Characters:** DAN, MAYA, NINA, LEO, ELLA, MAX. **Location:** HOME_PORCH. **Wardrobe:** W01 only.
@@ -906,7 +901,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAX:** Fine. I'll keep the welcome speech till we have an answer.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_041 | 00:06:40–00:06:50 | It is all right to leave a note
 
 **Characters:** DAN, MAYA, LEO. **Location:** NEIGHBOR_PORCH. **Wardrobe:** W01 only.
@@ -1085,7 +1079,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAX:** My plate's got a bit more patience than my stomach.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_049 | 00:08:00–00:08:10 | A small admission while waiting
 
 **Characters:** DAN, MAYA, LEO. **Location:** NEIGHBOR_PORCH. **Wardrobe:** W01 only.
@@ -1266,7 +1259,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAYA:** And a very kind person looked after it. Thank you.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_057 | 00:09:20–00:09:30 | Thanks before leaving
 
 **Characters:** DAN, MAYA, NINA. **Location:** NEIGHBOR_PORCH. **Wardrobe:** W01 only.
@@ -1443,7 +1435,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **LEO:** I'll save my welcome till we actually have our slices.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_065 | 00:10:40–00:10:50 | A place for the empty packaging
 
 **Characters:** MAYA, ELLA, NINA. **Location:** HOME_KITCHEN. **Wardrobe:** W01 only.
@@ -1620,7 +1611,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **ELLA:** And the person who noticed the green door in the picture.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_073 | 00:12:00–00:12:10 | A short hello from Grandpa Ed
 
 **Characters:** NINA, DAN, MAX. **Location:** HOME_TABLE. **Wardrobe:** W01 only.

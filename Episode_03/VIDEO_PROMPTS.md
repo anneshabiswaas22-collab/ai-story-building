@@ -10,7 +10,6 @@ Global negatives: no replacement faces, extra family members, wardrobe changes, 
 
 Legacy sync scripts and subtitle files are not included in this production layout. Retiming must be checked against recorded dialogue before assembly.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_001 | 00:00:00–00:00:10 | The breakfast we promised
 
 **Characters:** DAN, MAYA, NINA. **Location:** HOME_KITCHEN. **Wardrobe:** W01 only.
@@ -187,7 +186,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAX:** Can I find something that looks like a pancake tool?
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_009 | 00:01:20–00:01:30 | The right flour
 
 **Characters:** MAYA, DAN, LEO. **Location:** PANTRY_SHELF. **Wardrobe:** W01 only.
@@ -366,7 +364,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **NINA:** Let's keep that space open once the pan gets warm.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_017 | 00:02:40–00:02:50 | Ingredients, not decorations
 
 **Characters:** MAYA, LEO, DAN. **Location:** PANTRY_SHELF. **Wardrobe:** W01 only.
@@ -543,7 +540,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAX:** I liked counting the mountains better than carrying them.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_025 | 00:04:00–00:04:10 | Sugar has a smaller measure
 
 **Characters:** MAYA, ELLA, DAN. **Location:** PREP_ISLAND. **Wardrobe:** W01 only.
@@ -720,7 +716,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAX:** Good. Nobody wants a crunchy bit of shell at breakfast.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_033 | 00:05:20–00:05:30 | Clean hands after the shells
 
 **Characters:** NINA, DAN. **Location:** HOME_KITCHEN. **Wardrobe:** W01 only.
@@ -897,7 +892,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAYA:** See how the batter holds together on its own?
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_041 | 00:06:40–00:06:50 | Give the batter its quiet minutes
 
 **Characters:** NINA, DAN, MAX. **Location:** PREP_ISLAND. **Wardrobe:** W01 only.
@@ -1074,7 +1068,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **NINA:** That tray has exactly enough room for breakfast.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_049 | 00:08:00–00:08:10 | The first pair takes shape
 
 **Characters:** DAN, NINA. **Location:** STOVE_STATION. **Wardrobe:** W01 only.
@@ -1251,7 +1244,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **NINA:** And Dan can still spot the one he's claimed.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_057 | 00:09:20–00:09:30 | A third pair, the same method
 
 **Characters:** DAN, NINA. **Location:** STOVE_STATION. **Wardrobe:** W01 only.
@@ -1428,7 +1420,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **DAN:** I know exactly which one I'm looking for on there.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_065 | 00:10:40–00:10:50 | The last stove job
 
 **Characters:** NINA, DAN. **Location:** STOVE_STATION. **Wardrobe:** W01 only.
@@ -1605,7 +1596,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **ELLA:** Can we find out what they taste like now?
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_073 | 00:12:00–00:12:10 | The first bite was worth waiting for
 
 **Characters:** DAN, LEO, MAYA. **Location:** HOME_TABLE. **Wardrobe:** W01 only.

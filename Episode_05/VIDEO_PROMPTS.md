@@ -15,7 +15,6 @@ Use the unchanged [cast previews](../ref/characters/), [continuity ledger (histo
 
 Legacy sync scripts and subtitle files are not included in this production layout. Retiming must be checked against recorded dialogue before assembly.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_001 | 00:00:00–00:00:10 | A picnic beyond our gate
 
 **Characters:** MAYA, NINA, DAN. **Location:** HOME_KITCHEN. **Wardrobe:** W01 only.
@@ -192,7 +191,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **DAN:** Good. We won't have to eat under a pencil mark.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_009 | 00:01:20–00:01:30 | A gate to somewhere new
 
 **Characters:** DAN, MAYA, NINA, LEO, ELLA, MAX. **Location:** PARK_GATE. **Wardrobe:** W01 only.
@@ -371,7 +369,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **DAN:** Ah. That's quite a lot for a picnic to be missing.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_017 | 00:02:40–00:02:50 | Three places too few
 
 **Characters:** DAN, MAX, LEO. **Location:** PARK_BENCH_FORK. **Wardrobe:** W01 only.
@@ -548,7 +545,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **DAN:** So that's where we should be taking these plates.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_025 | 00:04:00–00:04:10 | A small admission
 
 **Characters:** DAN, LEO, MAX. **Location:** PARK_BENCH_FORK. **Wardrobe:** W01 only.
@@ -725,7 +721,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **LEO:** Come on, Dad. Lunch won't find us sitting here.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_033 | 00:05:20–00:05:30 | Back to a known point
 
 **Characters:** DAN, LEO, MAX. **Location:** PARK_FOUNTAIN. **Wardrobe:** W01 only.
@@ -902,7 +897,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **DAN:** I owe that squirrel a thank-you. You two, too.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_041 | 00:06:40–00:06:50 | Good information, better directions
 
 **Characters:** NINA, ELLA, DAN. **Location:** PARK_OAK_PICNIC. **Wardrobe:** W01 only.
@@ -1079,7 +1073,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAX:** Good. My knees were hoping for some blanket space.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_049 | 00:08:00–00:08:10 | The clean plates arrive
 
 **Characters:** ELLA, MAYA, DAN. **Location:** PARK_OAK_PICNIC. **Wardrobe:** W01 only.
@@ -1256,7 +1249,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAX:** Can it keep doing that till I finish my lunch?
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_057 | 00:09:20–00:09:30 | What the other bench taught us
 
 **Characters:** DAN, LEO, MAX. **Location:** PARK_OAK_PICNIC. **Wardrobe:** W01 only.
@@ -1433,7 +1425,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAX:** And if you see the squirrel, wave across at us.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_065 | 00:10:40–00:10:50 | The fountain keeps its voice
 
 **Characters:** DAN, MAX, ELLA. **Location:** PARK_OAK_PICNIC. **Wardrobe:** W01 only.
@@ -1610,7 +1601,6 @@ Legacy sync scripts and subtitle files are not included in this production layou
 
 **MAX:** I'll wave for him. His paws look busy staying still.
 
-## use same model omni 1.2 my charecter sheet and ref img and generate 1 shot 10 sec 360p
 ## SHOT_073 | 00:12:00–00:12:10 | Two benches, one good memory
 
 **Characters:** DAN, NINA, ELLA. **Location:** PARK_FOUNTAIN. **Wardrobe:** W01 only.
